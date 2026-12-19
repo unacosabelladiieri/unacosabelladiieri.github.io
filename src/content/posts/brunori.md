@@ -19,7 +19,7 @@ Una dote impagabile delle canzoni di Brunori è la facilità al primo ascolto. D
 
 https://www.youtube.com/watch?v=e9RSSVpgnZc
 
-*Dove te ne stai andando amico mio    
+*Dove te ne stai andando amico mio*      
 *Me ne vado al mare*  
 *Passo da mio fratello, c'è mio nipote*  
 *che mi fa respirare.*  
