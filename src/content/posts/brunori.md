@@ -15,42 +15,44 @@ Le due serate "di Natale" ad Avezzano sono più acustiche sia per cornice e pubb
 
 ![](brunori2.jpeg)
 
+Una dote impagabile delle canzoni di Brunori è la facilità al primo ascolto. Da non confondere, ovviamente, con la banalità (tutt'altro). Per me che ne conoscevo gran parte del repertorio, è stato come ascoltare un vecchio amico raccontare in modo diverso alcune storie già note, che non stancano mai. Ma è facile immaginare che parte del pubblico fosse meno appassionato, e più curioso. Ed è per loro, io penso, che la sorpresa è stata più grande.
+
 https://www.youtube.com/watch?v=e9RSSVpgnZc
 
-*Dove te ne stai andando amico mio*
-*Me ne vado al mare*
-*Passo da mio fratello, c'è mio nipote*
-*che mi fa respirare.*
-*Ma dove sei stato tutto questo tempo*
-*Stavo chiuso in casa*
-*A meditare, ad aspettare*
-*Che il mondo intero smettesse di girare.*
-*Ma l'ho capito finalmente*
-*Che io del mondo non c'ho capito niente*
-*Che voglio fare il furbo e invece sono*
-*Un fesso come sempre*
-*Me lo dicevi anche tu*
-*La vita va vissuta*
-*Senza trovarci un senso.*
-*Me lo dicevi anche tu*
-*La vita va vissuta*
-*E invece io la penso*
-*Ma dimmi un po' che cosa stai cercando*
-*Io cerco la risposta*
-*Mio padre l'aveva messa lì in ufficio*
-*Ma qualcuno l'ha nascosta.*
-*Ed ho capito finalmente*
-*Che il rimpianto non serve quasi a niente*
-*È solo un altro modo un po' infantile*
-*Per sentirmi intelligente.*
-*Me lo dicevi sempre*
-*La vita è una prigione*
-*Che vedi solo tu.*
-*Me lo dicevi sempre*
-*La vita è una catena*
-*Che chiudi a chiave tu*
-*Dove te ne stai andando amico mio*
-*Forse torno a casa*
-*C'è qualcuno che mi aspetta e finalmente*
-*Sorriderà.*
+*Dove te ne stai andando amico mio    
+*Me ne vado al mare*  
+*Passo da mio fratello, c'è mio nipote*  
+*che mi fa respirare.*  
+*Ma dove sei stato tutto questo tempo*  
+*Stavo chiuso in casa*  
+*A meditare, ad aspettare*  
+*Che il mondo intero smettesse di girare.*  
+*Ma l'ho capito finalmente*  
+*Che io del mondo non c'ho capito niente*  
+*Che voglio fare il furbo e invece sono*  
+*Un fesso come sempre*  
+*Me lo dicevi anche tu*  
+*La vita va vissuta*  
+*Senza trovarci un senso.*  
+*Me lo dicevi anche tu*  
+*La vita va vissuta*  
+*E invece io la penso*  
+*Ma dimmi un po' che cosa stai cercando*  
+*Io cerco la risposta*  
+*Mio padre l'aveva messa lì in ufficio*  
+*Ma qualcuno l'ha nascosta.*  
+*Ed ho capito finalmente*  
+*Che il rimpianto non serve quasi a niente*  
+*È solo un altro modo un po' infantile*  
+*Per sentirmi intelligente.*  
+*Me lo dicevi sempre*  
+*La vita è una prigione*  
+*Che vedi solo tu.*  
+*Me lo dicevi sempre*  
+*La vita è una catena*  
+*Che chiudi a chiave tu*  
+*Dove te ne stai andando amico mio*  
+*Forse torno a casa*  
+*C'è qualcuno che mi aspetta e finalmente*  
+*Sorriderà.*  
 
