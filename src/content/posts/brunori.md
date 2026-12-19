@@ -1,6 +1,6 @@
 ---
 title: La vita va vissuta e invece io la penso
-pubDate: 2026-10-18
+pubDate: 2026-12-18
 description: Brunori Sas in concerto ad Avezzano
 cover: ./allegati/brunori.jpeg
 tags:
